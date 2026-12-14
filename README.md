@@ -6,7 +6,7 @@ engagement: regular client meetings, wireframes, UX/UI designs, and new feature
 integrations — including an AI chatbot.
 
 ## front page
-![Homepage](https://github.com/Entrepesh95/web-project---renovation/blob/main/webpagerenovate.png) 
+![Homepage](https://github.com/Entrepesh95/web-project---renovation/blob/main/webpage%20renovate.png)) 
 
 ## chat page
 ![Homepage - chat](https://github.com/Entrepesh95/web-project---renovation/blob/main/renovatepage.png) 
