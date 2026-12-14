@@ -1,6 +1,6 @@
 # Website Renovation — Clean Tech
 
-A solo university project to redesign and modernise an existing, outdated client
+A team university project to redesign and modernise an existing, outdated client
 website. The brief came from a real site (Rippen) and the work ran like a real
 engagement: regular client meetings, wireframes, UX/UI designs, and new feature
 integrations — including an AI chatbot.
