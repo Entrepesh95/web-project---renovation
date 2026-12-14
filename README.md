@@ -1,7 +1,41 @@
-# Website renovation - Clean Tech
+# Website Renovation — Clean Tech
 
-A website that was requested as a univeristy solo project from the Rippen site, to be renovate it and include new features. this include regular meeting with the client to show wireframes,
-UX/UI designs and new integrations of AI as a chatbot.
+A solo university project to redesign and modernise an existing, outdated client
+website. The brief came from a real site (Rippen) and the work ran like a real
+engagement: regular client meetings, wireframes, UX/UI designs, and new feature
+integrations — including an AI chatbot.
 
-the website was very out of date, which was very old style and require new modifications that the users finds easy to navigate.
+<!-- Add a before/after screenshot or a GIF of the chatbot here -->
+<!-- ![Homepage](screenshot.png) -->
 
+## What it does
+- A multi-page, responsive marketing and membership website
+- Redesigned navigation and layout focused on ease of use for the client's users
+- Membership, sign-in and user/business profile pages
+- An **AI chatbot** (Google Gemini) that answers visitor questions
+
+## Tech stack
+- HTML5
+- CSS3 (modular stylesheets per section)
+- JavaScript
+- Google Gemini API (AI chatbot)
+
+## Process
+- Gathered requirements from the client and reviewed the existing (dated) site
+- Produced wireframes and UX/UI designs
+- Held regular client meetings to review progress
+- Built the new site and integrated an AI assistant
+
+## Running it locally
+It's a static site — clone and open `project/index.html` in your browser:
+```
+git clone https://github.com/Entrepesh95/web-project---renovation.git
+```
+
+> **Note:** the AI chatbot needs a Google Gemini API key. Add your own key where
+> the code reads it, and never commit a real key to the repo.
+
+## What I learned
+Running a project with a real client from brief to delivery — translating vague
+requirements into wireframes and a working site — and integrating a third-party
+AI API into a front-end, handling the request/response flow and error states.
