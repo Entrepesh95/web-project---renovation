@@ -1,5 +1,5 @@
 // API key must be placed here in order to run the AI model
-const GEMINI_API_KEY = "AIzaSyAtTPvSa3617wx64aoHq2QSK8WnH5qSiQ0";
+const GEMINI_API_KEY = "API-KEY-GOES-HERE";
 
 
 // Functionto the AI model a question
