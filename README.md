@@ -5,8 +5,11 @@ website. The brief came from a real site (Rippen) and the work ran like a real
 engagement: regular client meetings, wireframes, UX/UI designs, and new feature
 integrations — including an AI chatbot.
 
-<!-- Add a before/after screenshot or a GIF of the chatbot here -->
-<!-- ![Homepage](screenshot.png) -->
+## front page
+![Homepage](https://github.com/Entrepesh95/web-project---renovation/blob/main/webpagerenovate.png) 
+
+## chat page
+![Homepage - chat](https://github.com/Entrepesh95/web-project---renovation/blob/main/renovatepage.png) 
 
 ## What it does
 - A multi-page, responsive marketing and membership website
